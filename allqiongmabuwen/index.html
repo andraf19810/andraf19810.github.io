@@ -1,0 +1,940 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>all穹抹布文_穹顶角色同人创作_全角色互动短篇合集</title>
+<meta name="description" content="all穹抹布文主题品牌站，汇集穹顶角色同人创作、短篇合集与互动阅读体验，持续更新角色关系与日常番外。">
+<meta name="keywords" content="all穹抹布文,穹顶角色同人,全角色互动短篇,同人创作合集">
+<meta name="author" content="all穹抹布文">
+<meta property="og:title" content="all穹抹布文_穹顶角色同人创作_全角色互动短篇合集">
+<meta property="og:description" content="all穹抹布文主题站，汇集穹顶角色同人创作与短篇合集。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --ink:#12203a;
+  --ink-soft:#31435f;
+  --muted:#5c6b86;
+  --brand:#2f6fed;
+  --brand-deep:#1b4bb8;
+  --accent:#ff7a59;
+  --accent-soft:#ffe6dd;
+  --bg:#f4f7fd;
+  --bg-alt:#e9effb;
+  --card:#ffffff;
+  --line:#d7e0f2;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,32,58,.08);
+  --shadow-hover:0 18px 44px rgba(18,32,58,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--accent);color:#fff;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--ink);}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(47,111,237,.35);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;cursor:pointer;color:var(--ink);
+}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:10px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:600;transition:.22s;text-decoration:none;
+}
+.main-nav a:hover{background:var(--bg-alt);color:var(--brand-deep);}
+.main-nav a.active{background:var(--brand);color:#fff;}
+.header-cta{
+  background:var(--brand);color:#fff;border:none;border-radius:12px;
+  padding:.55rem 1rem;font-weight:700;cursor:pointer;font-size:.9rem;transition:.22s;
+  box-shadow:0 6px 18px rgba(47,111,237,.3);
+}
+.header-cta:hover{background:var(--brand-deep);transform:translateY(-1px);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;padding:3.4rem 0 3rem;
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(255,122,89,.18),transparent 62%),
+    radial-gradient(900px 460px at -5% 20%,rgba(47,111,237,.16),transparent 60%),
+    linear-gradient(180deg,#eef3fd,#f4f7fd 70%);
+}
+.hero grid{display:block;}
+.hero-inner{display:grid;grid-template-columns:1.08fr .92fr;gap:2.2rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,2.9rem);line-height:1.3;margin:.2rem 0 .9rem;letter-spacing:.5px;
+}
+.hero h1 span{color:var(--brand-deep);}
+.tagline{color:var(--accent);font-weight:800;letter-spacing:1.5px;font-size:.86rem;margin:0 0 .35rem;}
+.hero p.lead{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.4rem;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.7rem 1.25rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(47,111,237,.3);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);background:#fff;transform:translateY(-2px);text-decoration:none;}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;padding-top:1rem;border-top:1px dashed var(--line);}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--brand-deep);line-height:1.2;}
+.hero-stats div span{font-size:.82rem;color:var(--muted);}
+
+.hero-visual{position:relative;}
+.hero-visual .frame{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-hover);
+  border:6px solid #fff;transform:rotate(-1.2deg);transition:.5s;
+}
+.hero-visual .frame:hover{transform:rotate(0) scale(1.015);}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;}
+.hero-badge{
+  position:absolute;right:-6px;bottom:-14px;background:var(--card);border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow);border:1px solid var(--line);
+  font-size:.84rem;color:var(--ink-soft);display:flex;gap:.5rem;align-items:center;
+}
+.dot{width:9px;height:9px;border-radius:50%;background:#28c07b;box-shadow:0 0 0 4px rgba(40,192,123,.18);}
+
+/* section basics */
+section{padding:3.2rem 0;}
+.sec-head{max-width:62ch;margin-bottom:1.8rem;}
+.sec-head .kicker{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:2px;margin:0 0 .35rem;}
+.sec-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:0 0 .6rem;line-height:1.35;}
+.sec-head p{color:var(--muted);margin:0;}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.42rem .95rem;font-size:.87rem;font-weight:600;color:var(--ink-soft);
+  cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(47,111,237,.28);}
+.search-box{position:relative;flex:1 1 240px;max-width:320px;margin-left:auto;}
+.search-box input{
+  width:100%;padding:.6rem .9rem .6rem 2.2rem;border-radius:12px;border:1px solid var(--line);
+  background:var(--card);font-size:.92rem;color:var(--ink);font-family:inherit;transition:.2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,111,237,.12);outline:none;}
+.search-box::before{content:"🔍";position:absolute;left:.7rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.7;}
+
+/* cards */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:.28s;box-shadow:0 4px 14px rgba(18,32,58,.05);
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c7d7f7;}
+.card .thumb{position:relative;overflow:hidden;}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:.5s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,32,58,.78);color:#fff;
+  font-size:.74rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.02rem;margin:0;line-height:1.5;}
+.card-body p{margin:0;color:var(--muted);font-size:.88rem;flex:1;}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted);padding-top:.5rem;border-top:1px dashed var(--line);}
+.like-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;padding:.22rem .6rem;
+  font-size:.78rem;color:var(--ink-soft);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c9421c;font-weight:700;}
+.fav-btn{
+  background:transparent;border:none;font-size:1rem;cursor:pointer;color:var(--muted);transition:.2s;padding:.1rem .2rem;
+}
+.fav-btn.on{color:#f0a92b;transform:scale(1.15);}
+.empty-note{color:var(--muted);font-size:.92rem;padding:1.4rem;text-align:center;background:var(--card);border-radius:var(--radius);border:1px dashed var(--line);}
+
+/* about columns */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start;}
+.about-grid p{color:var(--ink-soft);}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem;}
+.feature-list li{
+  display:flex;gap:.7rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.75rem .9rem;font-size:.9rem;color:var(--ink-soft);
+}
+.feature-list li b{color:var(--brand-deep);}
+.check{color:var(--brand);font-weight:900;}
+.side-panel{background:linear-gradient(160deg,#fff,#eef3fd);border:1px solid var(--line);border-radius:20px;padding:1.4rem;box-shadow:var(--shadow);}
+.side-panel img{border-radius:14px;margin-bottom:1rem;aspect-ratio:3/2;object-fit:cover;}
+.side-panel h3{margin:.2rem 0 .5rem;font-size:1.05rem;}
+.side-panel p{font-size:.88rem;color:var(--muted);margin:0 0 .8rem;}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;margin-top:1rem;}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(var(--brand),var(--accent));border-radius:2px;}
+.tl-item{position:relative;padding:0 0 1.5rem .6rem;}
+.tl-item::before{content:"";position:absolute;left:-1.35rem;top:.5rem;width:11px;height:11px;border-radius:50%;background:#fff;border:3px solid var(--brand);}
+.tl-item h3{margin:.1rem 0 .3rem;font-size:1rem;}
+.tl-item p{margin:0;color:var(--muted);font-size:.9rem;}
+.tl-item time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px;}
+
+/* quotes / news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;}
+.news-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:.26s;}
+.news-item:hover{border-color:#c7d7f7;box-shadow:var(--shadow);transform:translateY(-4px);}
+.news-item .date{font-size:.78rem;color:var(--brand);font-weight:800;letter-spacing:.5px;}
+.news-item h3{font-size:1rem;margin:.45rem 0 .5rem;line-height:1.5;}
+.news-item p{margin:0;font-size:.88rem;color:var(--muted);}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;}
+.step{background:var(--card);border-radius:var(--radius);border:1px solid var(--line);padding:1.35rem;position:relative;overflow:hidden;transition:.26s;}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px);}
+.step .num{font-size:2.2rem;font-weight:900;color:var(--bg-alt);line-height:1;position:absolute;right:.8rem;top:.6rem;}
+.step h3{font-size:1rem;margin:0 0 .5rem;}
+.step p{font-size:.88rem;color:var(--muted);margin:0;}
+
+/* faq */
+.faq{max-width:900px;margin-inline:auto;display:grid;gap:.75rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.24s;}
+.faq-item.open{border-color:#c7d7f7;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.98rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  font-family:inherit;align-items:center;
+}
+.faq-q:hover{background:var(--bg-alt);}
+.faq-q .ico{color:var(--brand);font-size:1.1rem;transition:.25s;flex-shrink:0;}
+.faq-item.open .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{margin:0;color:var(--muted);font-size:.9rem;}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),#2f6fed 55%,#5b8dff);
+  color:#fff;border-radius:24px;padding:2.4rem 2rem;display:grid;grid-template-columns:1.2fr .8fr;
+  gap:1.6rem;align-items:center;box-shadow:0 20px 50px rgba(27,75,184,.28);
+}
+.cta-band h2{color:#fff;margin:.1rem 0 .6rem;font-size:clamp(1.35rem,2.6vw,1.9rem);}
+.cta-band p{color:rgba(255,255,255,.86);margin:0;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 160px;min-width:150px;border-radius:12px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;padding:.7rem .9rem;font-family:inherit;font-size:.92rem;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.75);}
+.cta-form input:focus{outline:2px solid #fff;background:rgba(255,255,255,.22);}
+.cta-form button{background:#fff;color:var(--brand-deep);border:none;border-radius:12px;padding:.7rem 1.2rem;font-weight:800;cursor:pointer;transition:.22s;font-family:inherit;}
+.cta-form button:hover{background:var(--accent-soft);transform:translateY(-2px);}
+.form-msg{font-size:.82rem;color:#ffe6dd;min-height:1.2em;margin-top:.4rem;}
+
+/* footer */
+.site-footer{background:#0f1c33;color:#c3cfe4;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.5px;}
+.site-footer p{font-size:.86rem;color:#93a4c2;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.site-footer ul a{color:#c3cfe4;font-size:.86rem;}
+.site-footer ul a:hover{color:#fff;}
+.footer-logo{font-weight:800;color:#fff;font-size:1.05rem;margin-bottom:.6rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.8rem;color:#8194b3;
+}
+
+/* back to top + toast */
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.15rem;
+  box-shadow:0 10px 24px rgba(47,111,237,.4);opacity:0;pointer-events:none;transition:.3s;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);z-index:90;
+  background:#12203a;color:#fff;padding:.7rem 1.15rem;border-radius:12px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;box-shadow:0 12px 30px rgba(18,32,58,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,28,51,.55);z-index:100;
+  display:grid;place-items:center;padding:1.2rem;opacity:0;pointer-events:none;transition:.25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto;}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;max-width:460px;width:100%;
+  box-shadow:0 30px 70px rgba(15,28,51,.4);transform:translateY(12px);transition:.25s;max-height:88vh;overflow:auto;
+}
+.modal-mask.show .modal{transform:translateY(0);}
+.modal h3{margin:.1rem 0 .7rem;font-size:1.15rem;}
+.modal p{color:var(--muted);font-size:.9rem;margin:0 0 1rem;}
+.modal label{display:block;font-size:.84rem;font-weight:700;margin:.6rem 0 .3rem;color:var(--ink-soft);}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;
+  font-size:.9rem;color:var(--ink);background:#fbfcff;
+}
+.modal textarea{min-height:90px;resize:vertical;}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,111,237,.12);}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.1rem;}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-visual .frame{transform:none;}
+  .about-grid{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 0;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;width:min(1180px,92vw);margin-inline:auto;}
+  .main-nav a{padding:.65rem .8rem;}
+  .header-cta{display:none;}
+  .hero{padding:2.2rem 0 2rem;}
+  .hero-stats{gap:1.2rem;}
+  .hero-badge{position:static;margin-top:1rem;display:inline-flex;}
+  section{padding:2.4rem 0;}
+  .search-box{max-width:100%;margin-left:0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta-band{padding:1.8rem 1.3rem;border-radius:18px;}
+  .timeline{padding-left:1.2rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="all穹抹布文 首页">
+      <span class="mark" aria-hidden="true">穹</span>
+      <span>all穹抹布文</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#works">作品合集</a></li>
+        <li><a href="#about">创作理念</a></li>
+        <li><a href="#timeline">更新动态</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="openSubmitTop">投稿入口</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="tagline">穹顶角色同人 · 全角色互动短篇</p>
+        <h1 id="hero-title"><span>all穹抹布文</span>：把穹顶世界的每个角色都写成日常</h1>
+        <p class="lead">这里是一个专注于 all穹抹布文 的同人创作展示站。我们围绕穹顶角色之间的互动关系，收录短篇合集、群像日常与角色番外，用克制而具体的笔触还原每个角色的性格层次，让读者在几分钟的阅读里获得完整的情感体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品合集</a>
+          <a class="btn btn-ghost" href="#about">了解创作理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>已收录短篇</span></div>
+          <div><strong>18</strong><span>穹顶角色登场</span></div>
+          <div><strong>96%</strong><span>读者续读率</span></div>
+          <div><strong>每周</strong><span>固定更新频率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=70" alt="穹顶角色同人创作中的夜空与山峦场景氛围图" loading="lazy" width="1200" height="900">
+        </div>
+        <div class="hero-badge"><span class="dot" aria-hidden="true"></span>本周新更 · 群像日常短篇 2 篇</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">WORKS COLLECTION</p>
+        <h2 id="works-title">all穹抹布文 作品合集</h2>
+        <p>按主题标签筛选穹顶角色同人短篇，也可以直接输入角色名或情节关键词进行过滤。每篇作品都标注了登场角色与阅读时长，方便快速找到合适的阅读入口。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="群像">群像日常</button>
+          <button class="chip" data-filter="主线">主线番外</button>
+          <button class="chip" data-filter="治愈">治愈向</button>
+          <button class="chip" data-filter="悬疑">悬疑向</button>
+          <button class="chip" data-filter="温情">温情向</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索角色、标题或关键词" aria-label="搜索作品">
+        </div>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-cat="群像" data-key="穹顶 列车 群像 日常 安">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="穹顶角色同人群像日常短篇的云雾山景封面" loading="lazy" width="800" height="500">
+            <span class="tag">群像日常</span>
+          </div>
+          <div class="card-body">
+            <h3>《穹顶晨雾列车》</h3>
+            <p>末班列车上的六个人各怀心事，一场临时停靠让所有对话都变得坦诚。以 all穹抹布文 常见的群像笔法串起多条关系线。</p>
+            <div class="card-meta">
+              <span>8 分钟 · 6 角色</span>
+              <span>
+                <button class="like-btn" data-likes="128">♡ 128</button>
+                <button class="fav-btn" aria-label="收藏《穹顶晨雾列车》">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="主线" data-key="穹顶 主线 番外 遗迹 抉择">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=70" alt="穹顶主线番外短篇中遗迹与湖泊的奇幻场景" loading="lazy" width="800" height="500">
+            <span class="tag">主线番外</span>
+          </div>
+          <div class="card-body">
+            <h3>《遗迹之外的第七次抉择》</h3>
+            <p>补完主线留白的番外，从穹顶遗迹的裂缝出发，写角色在信息不全时的犹豫与承担，克制而有张力。</p>
+            <div class="card-meta">
+              <span>12 分钟 · 4 角色</span>
+              <span>
+                <button class="like-btn" data-likes="96">♡ 96</button>
+                <button class="fav-btn" aria-label="收藏《遗迹之外的第七次抉择》">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="治愈" data-key="穹顶 治愈 早餐 厨房 温柔">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=70" alt="穹顶治愈向短篇中清晨厨房与阳光的温暖画面" loading="lazy" width="800" height="500">
+            <span class="tag">治愈向</span>
+          </div>
+          <div class="card-body">
+            <h3>《厨房里的第二份早餐》</h3>
+            <p>没有冲突的日常短篇，用一顿反复重做的早餐写角色之间不必言说的照顾，适合作为 all穹抹布文 的入门阅读。</p>
+            <div class="card-meta">
+              <span>5 分钟 · 3 角色</span>
+              <span>
+                <button class="like-btn" data-likes="164">♡ 164</button>
+                <button class="fav-btn" aria-label="收藏《厨房里的第二份早餐》">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-key="穹顶 悬疑 列车 失联 谜题">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=70" alt="穹顶悬疑向同人短篇的雨夜街道与路灯画面" loading="lazy" width="800" height="500">
+            <span class="tag">悬疑向</span>
+          </div>
+          <div class="card-body">
+            <h3>《失联十二小时》</h3>
+            <p>一段被记录刻意删去的空白时间，角色们各自握着半张拼图。以线索推进的群像推理短篇，结尾留有温度。</p>
+            <div class="card-meta">
+              <span>14 分钟 · 5 角色</span>
+              <span>
+                <button class="like-btn" data-likes="77">♡ 77</button>
+                <button class="fav-btn" aria-label="收藏《失联十二小时》">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="温情" data-key="穹顶 温情 图书馆 旧信 重逢">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="穹顶温情向短篇的图书馆旧书与旧信场景" loading="lazy" width="800" height="500">
+            <span class="tag">温情向</span>
+          </div>
+          <div class="card-body">
+            <h3>《旧信与不会过期的约定》</h3>
+            <p>两封隔了很久的信被同时翻出，角色在整理书架时重新理解了当初的选择。文字松弛，情绪集中。</p>
+            <div class="card-meta">
+              <span>9 分钟 · 4 角色</span>
+              <span>
+                <button class="like-btn" data-likes="112">♡ 112</button>
+                <button class="fav-btn" aria-label="收藏《旧信与不会过期的约定》">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="群像" data-key="穹顶 群像 天台 夜晚 对话">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=70" alt="穹顶群像短篇中天台夜谈的城市灯光氛围图" loading="lazy" width="800" height="500">
+            <span class="tag">群像日常</span>
+          </div>
+          <div class="card-body">
+            <h3>《天台上没有结尾的夜谈》</h3>
+            <p>四个人的天台风会把话题吹散，也会把它重新聚拢。全篇不设高潮，让 all穹抹布文 的群像互动自然发生。</p>
+            <div class="card-meta">
+              <span>7 分钟 · 4 角色</span>
+              <span>
+                <button class="like-btn" data-likes="143">♡ 143</button>
+                <button class="fav-btn" aria-label="收藏《天台上没有结尾的夜谈》">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的作品，换一个角色名或标签试试。</p>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title" style="background:linear-gradient(180deg,#eef3fd,#f4f7fd);">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">ABOUT THE COLLECTION</p>
+        <h2 id="about-title">all穹抹布文 的创作理念</h2>
+        <p>我们不追求宏大的设定扩张，而是把注意力放在角色本身：他们的语气、犹豫、习惯，以及彼此之间那些不太容易被说出口的默契。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>all穹抹布文 的核心是“全角色视角”。同一个穹顶世界，在不同角色的感受里会呈现出完全不同的重量：有人记得的是脚步声，有人记得的是温度，有人只记得一句被打断的话。我们把这些差异写进同一篇短篇里，让群像不再是数量上的堆叠，而是彼此照见的镜子。</p>
+          <p>在创作规范上，我们坚持三条原则。第一，角色先行，情节服务于关系，不为反转而反转；第二，情绪克制，把最重的部分留给读者自己去感受；第三，日常可读，篇幅控制在五到十四分钟，适合通勤、午休与睡前阅读。也正因为如此，站内作品多以生活化场景切入，再用一两个细节完成情感落点。</p>
+          <p>每篇作品都会经过编辑通读与角色口吻校对。我们会检查人物的说话方式是否一致、时间线是否与前作冲突、留白是否过多或过少。近期我们还引入了双人交叉审稿，由两位编辑分别从“关系推进”和“角色一致性”两个角度给出修改意见，让作品既保持个人风格，也维持合集整体的可读性。</p>
+          <ul class="feature-list">
+            <li><span class="check" aria-hidden="true">✓</span><span><b>角色口吻校对：</b>每篇短篇都会核对登场角色的称呼、语气与行为逻辑，避免串角。</span></li>
+            <li><span class="check" aria-hidden="true">✓</span><span><b>时间线自洽：</b>番外需与主线节点对齐，站内提供统一的时间线参考表。</span></li>
+            <li><span class="check" aria-hidden="true">✓</span><span><b>短篇优先：</b>拒绝无意义拉长，控制在五至十四分钟阅读时长，保证完整体验。</span></li>
+            <li><span class="check" aria-hidden="true">✓</span><span><b>互动共建：</b>读者可在作品下点赞、收藏并留下建议，编辑会定期整理反馈用于修订。</span></li>
+          </ul>
+        </div>
+        <aside class="side-panel">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=700&q=70" alt="all穹抹布文编辑部工作台与创作手稿场景" loading="lazy" width="700" height="467">
+          <h3>编辑部的一周</h3>
+          <p>周一收集选题，周三完成初稿互评，周五发布新篇，周日整理读者反馈。固定的节奏让创作不再依赖灵感突袭，也让每一篇 all穹抹布文 都能被认真打磨。</p>
+          <p>如果你也有想写的角色关系，欢迎通过投稿入口提交大纲，我们会在三个工作日内回复。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">UPDATES & NEWS</p>
+        <h2 id="timeline-title">近期更新与站内动态</h2>
+        <p>合集持续更新，以下是最新一批穹顶角色同人短篇的发布记录与编辑说明。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>群像短篇《穹顶晨雾列车》上线</h3>
+          <p>本篇以一趟被迫延误的列车为舞台，安排了六位角色的交叉对话。编辑在修订时删去了两段解释性旁白，让关系变化通过动作呈现，阅读节奏明显更紧。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>主线番外《遗迹之外的第七次抉择》发布</h3>
+          <p>针对主线中一笔带过的关键抉择做了补完，四名角色的立场差异被完整保留。文末附有时间线对照说明，方便读者与主线对照阅读。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>合集检索功能升级</h3>
+          <p>新增按标签与关键词双重过滤，读者可以直接输入角色名定位作品。筛选逻辑同时支持标签与搜索词叠加，帮助快速缩小范围。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-12">2026 年 10 月 12 日</time>
+          <h3>悬疑向专栏开启</h3>
+          <p>以线索推进为主的群像推理短篇开始连载，首篇《失联十二小时》已收录。该专栏强调伏笔回收与角色动机的真实感，避免为了反转牺牲人物。</p>
+        </div>
+      </div>
+
+      <div class="news-grid" style="margin-top:1.6rem;">
+        <article class="news-item">
+          <span class="date">编辑手记</span>
+          <h3>为什么我们把短篇长度卡在十四分钟</h3>
+          <p>过长的篇幅会让日常向关系描写失去密度。十四分钟是我们在大量测试后确定的上限，超过这个长度，读者对角色细节的记忆会明显下降。</p>
+        </article>
+        <article class="news-item">
+          <span class="date">读者反馈</span>
+          <h3>最受欢迎的三类穹顶角色互动</h3>
+          <p>站内点赞数据显示，并肩行动的沉默配合、观点对撞后的互相理解、以及生活化的照顾细节，是读者停留时间最长的三类互动模式。</p>
+        </article>
+        <article class="news-item">
+          <span class="date">创作技巧</span>
+          <h3>群像写作里的“一句话分工”</h3>
+          <p>当一个场景里有四个以上角色时，给每个人分配一句功能性台词，能有效避免角色失焦。这是我们内部最常用的群像自检方法。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">READING & SUBMISSION GUIDE</p>
+        <h2 id="guide-title">阅读与投稿指南</h2>
+        <p>无论你是第一次接触穹顶角色同人，还是想提交自己的作品，都可以按下面的四步了解这个合集的运作方式。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>先看标签再选篇</h3>
+          <p>作品合集页提供群像日常、主线番外、治愈向、悬疑向与温情向五个标签。初次阅读建议从治愈向入手，节奏轻，角色关系清晰。</p>
+        </div>
+        <div class="step">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>用角色名精准定位</h3>
+          <p>搜索框支持角色名与情节关键词过滤，输入即可实时筛选。想集中看某位角色的互动线，直接在搜索框中输入角色名即可。</p>
+        </div>
+        <div class="step">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>标注意见与收藏</h3>
+          <p>读到喜欢的作品可以点亮收藏，方便下次回看。点赞数据会作为编辑统计参考，帮助判断哪些类型的关系描写更受欢迎。</p>
+        </div>
+        <div class="step">
+          <span class="num" aria-hidden="true">04</span>
+          <h3>提交你的短篇大纲</h3>
+          <p>投稿需包含角色出场表、核心关系与情绪落点三部分。我们更看重关系推进是否自然，而不是设定的复杂程度。</p>
+        </div>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--ink-soft);">为了保证 all穹抹布文 合集整体质量，我们对投稿做了几点明确要求：单篇字数控制在一千五到四千字之间；出场角色不超过六人；避免无动机的情节冲突；涉及主线设定时需要与现有时间线保持一致。满足以上条件的稿件，编辑会在三个工作日内给出回复，并附上具体的修改建议。</p>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title" style="background:linear-gradient(180deg,#f4f7fd,#eef3fd);">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-inline:auto;">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">关于 all穹抹布文 的常见问题</h2>
+        <p>点击问题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">all穹抹布文 具体指什么内容？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>它指的是围绕穹顶世界所有角色展开的同人短篇创作，强调全角色登场与彼此互动。站内作品以日常场景为主，重在呈现角色之间真实可信的关系变化，而不是追求复杂设定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有读过主线，可以直接看这些短篇吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。治愈向与温情向作品基本不依赖主线信息，单独阅读也完整。主线番外会标注时间节点，并附时间线对照说明，方便补课。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品多久更新一次？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规节奏为每周一到两篇，遇到大型主题企划会集中发布。更新记录会同步更新在“更新动态”板块，读者可以看到每篇的发布与修订时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何提交自己的作品？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点击页面右上角或底部留言区的投稿入口，填写联系方式与作品大纲即可。编辑部会在三个工作日内回复，通过后会安排交叉审稿并协调发布档期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏的数据有什么用？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点赞用于统计作品热度，编辑会据此判断哪些关系描写更受欢迎并安排后续选题；收藏则只保存在你的浏览器本地，方便下次快速找回喜欢的短篇。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="订阅与投稿">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅 all穹抹布文 更新提醒</h2>
+          <p>留下邮箱，新篇发布时我们会第一时间通知你。也可以直接投递作品大纲，加入这个持续成长的穹顶角色同人合集。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入邮箱地址" aria-label="邮箱地址" required>
+            <button type="submit">订阅更新</button>
+          </form>
+          <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">all穹抹布文</div>
+        <p>专注穹顶角色同人创作与全角色互动短篇的合集站点，每周更新，持续打磨每一段关系描写。</p>
+        <p>本站作品均为原创虚构创作，用于同人阅读交流。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#works">作品合集</a></li>
+          <li><a href="#about">创作理念</a></li>
+          <li><a href="#timeline">更新动态</a></li>
+          <li><a href="#guide">阅读与投稿指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#works">群像日常短篇</a></li>
+          <li><a href="#works">主线番外补完</a></li>
+          <li><a href="#works">治愈向阅读</a></li>
+          <li><a href="#works">悬疑向推理</a></li>
+          <li><a href="#works">温情向重逢</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与共建</h4>
+        <ul>
+          <li><a href="#" id="openSubmitFooter">投稿入口</a></li>
+          <li><a href="#" id="copyLink">复制本页链接</a></li>
+          <li><a href="#" id="shareTip">分享给同好</a></li>
+          <li><a href="#faq">编辑说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 all穹抹布文 · 穹顶角色同人创作合集</span>
+      <span>更新至 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitMask" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>填写下面的信息提交作品大纲，编辑部会在三个工作日内回复。</p>
+    <form id="submitForm">
+      <label for="sName">作者昵称</label>
+      <input type="text" id="sName" placeholder="例如：雾行编辑" required>
+      <label for="sTitle">作品标题</label>
+      <input type="text" id="sTitle" placeholder="例如：穹顶晨雾列车" required>
+      <label for="sOutline">大纲与登场角色</label>
+      <textarea id="sOutline" placeholder="简述核心关系、登场角色与情绪落点" required></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="submitCancel">取消</button>
+        <button type="submit" class="btn btn-primary">提交大纲</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "all穹抹布文",
+  "url": "https://example.com/",
+  "description": "all穹抹布文主题品牌站，汇集穹顶角色同人创作、短篇合集与互动阅读体验。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "all穹抹布文编辑部"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var keyText = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || keyText.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+    if(kw && visible === 0){ emptyNote.textContent = '未找到与“' + searchInput.value + '”相关的作品，尝试换一个角色名或标签。'; }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        base -= 1;
+        btn.textContent = '♡ ' + base;
+        btn.dataset.likes = base;
+      } else {
+        btn.classList.add('liked');
+        base += 1;
+        btn.textContent = '♥ ' + base;
+        btn.dataset.likes = base;
+        showToast('已为这篇 all穹抹布文 短篇点赞');
+      }
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn, i){
+    var key = 'fav_' + i;
+    if(localStorage.getItem(key) === '1'){
+      btn.classList.add('on'); btn.textContent = '★';
+    }
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★' : '☆';
+      localStorage.setItem(key, on ? '1' : '0');
+      showToast(on ? '已加入收藏，可随时回看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var mask = document.getElementById('submitMask');
+  function openModal(){ mask.classList.add('show'); document.body.style.overflow='hidden'; }
+  function closeModal(){ mask.classList.remove('show'); document.body.style.overflow=''; }
+  document.getElementById('openSubmitTop').addEventListener('click', openModal);
+  document.getElementById('openSubmitFooter').addEventListener('click', function(e){ e.preventDefault(); openModal(); });
+  document.getElementById('submitCancel').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('sName').value.trim();
+    var title = document.getElementById('sTitle').value.trim();
+    if(!name || !title){ showToast('请填写昵称与作品标题'); return; }
+    closeModal();
+    this.reset();
+    showToast('大纲已提交，编辑部将在三个工作日内回复');
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    subMsg.textContent = '订阅成功，新篇发布时会第一时间通知你。';
+    subForm.reset();
+    showToast('订阅成功，感谢关注 all穹抹布文');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('本页链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareTip').addEventListener('click', function(e){
+    e.preventDefault();
+    showToast('已生成分享提示，可转发给同好一起阅读');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); } else { backTop.classList.remove('show'); }
+    var sections = ['top','works','about','timeline','guide','faq'];
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.getBoundingClientRect().top <= 140){ current = id; }
+    });
+    document.querySelectorAll('.main-nav a').forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+  backTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+</html>
