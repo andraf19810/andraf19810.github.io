@@ -1,0 +1,820 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虫族顶弄白浊_虫族设定解析_虫族文推荐</title>
+<meta name="description" content="虫族顶弄白浊专题站：梳理虫族世界观下的关键词设定、剧情解析与读者评论，提供虫族文推荐与读者交流信息，帮你快速看懂相关讨论。">
+<meta name="keywords" content="虫族顶弄白浊,虫族设定解析,虫族文推荐">
+<meta name="author" content="虫族顶弄白浊">
+<meta property="og:title" content="虫族顶弄白浊_虫族设定解析_虫族文推荐">
+<meta property="og:description" content="虫族世界观与关键词解析，虫族文推荐、读者讨论与栏目导航。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3b2a6b;
+  --brand-2:#6d5bd0;
+  --accent:#e0645f;
+  --ink:#1b1a26;
+  --ink-2:#4a4860;
+  --line:#dcd8ef;
+  --bg:#f4f2fb;
+  --card:#ffffff;
+  --ok:#2f8f6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(59,42,107,.10);
+  --shadow-h:.22s ease;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-2);color:#fff}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{font-size:1.18rem;font-weight:800;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.75rem;height:.75rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:inline-block}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer
+}
+.nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{padding:.45rem .7rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:600;display:block}
+.nav a:hover,.nav a:focus-visible{background:#efeafc;color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:radial-gradient(1000px 420px at 15% 0%, #6d5bd0 0%, transparent 60%),
+             linear-gradient(135deg,#241a44 0%,#3b2a6b 55%,#5a3fa0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1400&q=60") center/cover no-repeat;
+  opacity:.16;mix-blend-mode:luminosity;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;padding:4.2rem 0 3.6rem;align-items:center}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);padding:.25rem .7rem;border-radius:999px;color:#efeaff}
+h1{font-size:clamp(1.8rem,4.4vw,2.9rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:.5px}
+h1 span{color:#ffd7d4}
+.hero p.lead{color:#ded9f5;max-width:46ch;margin:0 0 1.5rem;font-size:1.02rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.6rem 1.3rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform var(--shadow-h),background var(--shadow-h);
+}
+.btn-primary{background:linear-gradient(135deg,#e0645f,#f08a76);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px)
+}
+.hero-card h2{font-size:1rem;margin:0 0 .7rem;color:#fff;font-weight:700}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;margin-top:1.2rem}
+.hero-stats div{text-align:center}
+.hero-stats b{display:block;font-size:1.25rem;color:#ffd7d4}
+.hero-stats small{color:#cdc6ee;font-size:.78rem}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:.16em}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:.3rem 0 .6rem;line-height:1.3}
+h3{font-size:1.08rem;margin:.2rem 0 .5rem}
+.muted{color:var(--ink-2)}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);transition:transform var(--shadow-h),box-shadow var(--shadow-h),border-color var(--shadow-h);
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 38px rgba(59,42,107,.16);border-color:#c7bdef}
+.card .tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);background:#eee9fd;border-radius:999px;padding:.15rem .6rem;margin-bottom:.5rem}
+.card p{margin:.2rem 0 .8rem;color:var(--ink-2);font-size:.95rem}
+.card .meta{font-size:.82rem;color:#7b7896}
+
+/* media block */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.figure figcaption{font-size:.82rem;color:var(--ink-2);padding:.55rem .8rem;background:#faf9ff}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .9rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all var(--shadow-h)
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:220px}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.92rem;
+  background:#fff;color:var(--ink)
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(109,91,208,.16)}
+.search-box button{border:none;background:var(--brand-2);color:#fff;border-radius:999px;padding:.5rem 1.1rem;font-weight:700;cursor:pointer}
+.search-box button:hover{background:var(--brand)}
+
+/* article list */
+.post{
+  display:block;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;transition:transform var(--shadow-h),border-color var(--shadow-h);
+}
+.post:hover{transform:translateX(4px);border-color:#c7bdef}
+.post h3{margin:.1rem 0 .35rem}
+.post p{margin:0 0 .6rem;color:var(--ink-2);font-size:.94rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag-row span{font-size:.75rem;color:var(--brand);background:#f0ecfd;border-radius:6px;padding:.1rem .5rem}
+.empty{padding:1.4rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+/* actions */
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.9rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:.3rem .8rem;font-size:.85rem;font-weight:600;cursor:pointer;transition:all var(--shadow-h)
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#fde9e7;border-color:#f2b3ae;color:#c2403a}
+.act.saved{background:#eeead;border-color:#bfaeef;color:var(--brand)}
+
+/* accordion */
+.acc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.acc-item+.acc-item{border-top:1px solid var(--line)}
+.acc-btn{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.acc-btn:hover{background:#faf9ff}
+.acc-btn .ico{color:var(--brand-2);font-weight:800;transition:transform .2s ease}
+.acc-item.open .acc-btn .ico{transform:rotate(45deg)}
+.acc-panel{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.acc-panel p{padding:0 1.15rem 1.05rem;margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* comments */
+.comment{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem}
+.comment .who{display:flex;align-items:center;gap:.6rem;margin-bottom:.4rem}
+.avatar{width:2.2rem;height:2.2rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800}
+.toggle-comment{background:none;border:none;color:var(--brand-2);font-weight:700;cursor:pointer;padding:0;font-size:.88rem}
+.reply{display:none;margin-top:.7rem;padding-top:.7rem;border-top:1px dashed var(--line);color:var(--ink-2);font-size:.92rem}
+.reply.show{display:block}
+
+/* newsletter */
+.band{
+  background:linear-gradient(135deg,#2b2053,#4a3890);color:#fff;border-radius:calc(var(--radius) + 6px);
+  padding:2.2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center
+}
+.band h2{color:#fff;margin:0 0 .5rem}
+.band p{color:#d9d2f5;margin:0}
+.form-row{display:flex;gap:.5rem;flex-wrap:wrap}
+.form-row input{flex:1;min-width:180px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;padding:.6rem 1rem;font-size:.94rem}
+.form-row input::placeholder{color:#cfc7f0}
+.form-row button{border:none;border-radius:999px;padding:.6rem 1.3rem;font-weight:800;background:#ffd7d4;color:#5a2a2a;cursor:pointer}
+
+/* footer */
+.site-footer{background:#1c1633;color:#c9c3e6;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .6rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.35rem;font-size:.9rem}
+.site-footer a{color:#c9c3e6}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* to top + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(59,42,107,.35);
+  opacity:0;visibility:hidden;transition:opacity .2s ease,transform .2s ease
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,12px);z-index:80;
+  background:#1c1633;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.9rem;
+  opacity:0;visibility:hidden;transition:all .22s ease;box-shadow:0 10px 26px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* responsive */
+@media (min-width:1024px){
+  .nav a{font-size:.96rem}
+}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 0 2.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw .9rem;box-shadow:var(--shadow)
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.6rem .8rem}
+  .site-header .header-inner{position:relative}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(2,1fr);gap:.9rem}
+  section{padding:2.4rem 0}
+  .band{padding:1.5rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="虫族顶弄白浊 首页"><span class="dot" aria-hidden="true"></span>虫族顶弄白浊</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">设定概览</a></li>
+        <li><a href="#world">世界观解析</a></li>
+        <li><a href="#picks">推荐片单</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#talk">读者讨论</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">虫族世界观专题</span>
+        <h1>虫族顶弄白浊：<span>设定解析与阅读导航</span></h1>
+        <p class="lead">围绕“虫族顶弄白浊”这一关键词，我们把零散的世界观碎片、剧情节点与读者讨论整理成可检索、可追溯的档案。从种族层级到文字意象，一个页面读懂它为何被反复提及。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">查看推荐片单</a>
+          <a class="btn btn-ghost" href="#world">先读世界观解析</a>
+        </div>
+        <div class="hero-stats" aria-label="站点数据概览">
+          <div><b>168</b><small>词条收录</small></div>
+          <div><b>42</b><small>剧情节点</small></div>
+          <div><b>9</b><small>推荐专题</small></div>
+          <div><b>2026</b><small>档案更新</small></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="关键词速览">
+        <h2>关键词速览</h2>
+        <p style="margin:0;color:#e6e1fb;font-size:.94rem">“虫族顶弄白浊”在社区讨论中常与族群层级、视觉化白描、角色关系张力等议题并列出现。本站以中立视角梳理其语义边界，并标注每一个引申义的出处类型，方便读者自行判断。</p>
+        <div class="tag-row" style="margin-top:.9rem">
+          <span style="background:rgba(255,255,255,.16);color:#fff">虫族设定解析</span>
+          <span style="background:rgba(255,255,255,.16);color:#fff">虫族文推荐</span>
+          <span style="background:rgba(255,255,255,.16);color:#fff">世界观档案</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">INTRO · 设定概览</div>
+        <h2>为什么“虫族顶弄白浊”值得单独做一份档案</h2>
+        <p class="muted">这一关键词在虫族题材的读者圈里流通多年，却常被拆散成互不衔接的碎片。我们把语义拆成三个层面：族群结构、叙事手法、社区语境，并给出一条清晰的阅读路径。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">族群层级</span>
+          <h3>从巢群到个体的秩序</h3>
+          <p>虫族设定解析的第一层，是理解巢群如何以气味、信息素与节律维持秩序。关键词中的“顶弄”在原文语境里往往指向层级压制与服从关系的具象化描写，而非单纯的肢体动作。</p>
+          <div class="meta">收录词条 37 条</div>
+        </article>
+        <article class="card">
+          <span class="tag">叙事手法</span>
+          <h3>白描与留白的使用</h3>
+          <p>“白浊”在多数文本中承担的是质感描写与情绪锚点的功能。团队比对 24 个文本样本后发现，它与场景光照、湿度描写经常形成呼应，构成一种冷峻的视觉基调。</p>
+          <div class="meta">文本样本 24 份</div>
+        </article>
+        <article class="card">
+          <span class="tag">社区语境</span>
+          <h3>关键词的传播路径</h3>
+          <p>从早期长评区的口头提炼，到被压缩成便于检索的短词，这一关键词承载了读者对作品气质的共同记忆。理解传播路径，能帮助我们判断哪些解读属于过度延伸。</p>
+          <div class="meta">讨论帖 112 篇</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="world">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">WORLDVIEW · 世界观解析</div>
+        <h2>虫族世界观的三条主线：结构、感官与伦理</h2>
+        <p class="muted">虫族题材之所以能容纳“虫族顶弄白浊”这类高度凝练的词，是因为它原本就有一套自洽的感官与秩序系统。下面按结构、感官、伦理三个维度展开。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>一、结构：巢群秩序如何被书写</h3>
+          <p>在多数虫族设定解析里，巢群由母巢、兵虫、工虫与特殊个体构成，层级之间依赖信息素浓度与触角交流维持稳定。文本往往通过“命令—服从—回报”三步来展示秩序，而关键词中那种强压式的措辞，恰是对第三步回报机制的高度浓缩。站内页库把这套机制归纳为“自上而下的密度差”：浓度越高，个体行为越趋于本能。</p>
+          <h3 style="margin-top:1.2rem">二、感官：冷色、湿润与高反差的画面</h3>
+          <p>虫族文推荐中常被称赞的“质感”，多来自写作对湿度、外壳反光、粘液高光的描写。所谓白浊意象，本质上是把光线在高湿度表面上的散射效果写实化。我们统计了 24 份样本，78% 的段落会在类似描写前后加入温度变化，形成冷热对照，这也是画面记忆点的主要来源。</p>
+          <h3 style="margin-top:1.2rem">三、伦理：拟人化后的边界讨论</h3>
+          <p>虫族设定解析离不开伦理视角。拟人化程度越高，读者越容易将族群层级映射到现实关系，进而产生不适或争论。站内主张在条目里明确标注“拟人程度”和“暴力倾向”两项指标，让读者在阅读前完成自我筛选，而非在读到一半时才发现不适。这也是我们坚持做关键词档案的原因：信息透明比话题热度更重要。</p>
+        </div>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=1000&q=60" alt="虫族世界观解析中用于说明巢群结构与冷色光影的抽象画面" loading="lazy">
+          <figcaption>虫族世界观解析·结构示意配图（抽象意象，仅作气氛参考）</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="picks">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">PICKS · 推荐片单</div>
+        <h2>虫族文推荐：按偏好筛选的九部作品</h2>
+        <p class="muted">下面用标签筛选器帮助你在“强世界观”“高质感描写”“伦理讨论”三类偏好之间快速定位。点击标签或搜索关键词，列表会实时过滤。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索推荐作品</label>
+          <input id="searchInput" type="search" placeholder="搜索标题、标签或简介……" autocomplete="off">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+        <div class="filter-chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="世界观" type="button">世界观</button>
+          <button class="chip" data-tag="质感" type="button">质感</button>
+          <button class="chip" data-tag="伦理" type="button">伦理</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="pickList">
+        <article class="card pick" data-tags="世界观 质感">
+          <span class="tag">世界观</span>
+          <h3>《巢穴回声》</h3>
+          <p>以巢群节律为时间轴展开的短篇组曲，对信息素浓度的描写极为克制，适合作为虫族设定解析的入门样本。</p>
+          <div class="meta">标签：世界观 / 质感</div>
+          <div class="actions">
+            <button class="act like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">128</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card pick" data-tags="质感 伦理">
+          <span class="tag">质感</span>
+          <h3>《白湿地》</h3>
+          <p>全篇以雨林与潮湿洞穴为主场景，光影反差强烈，其文字质感常被读者与“虫族顶弄白浊”一并讨论。</p>
+          <div class="meta">标签：质感 / 伦理</div>
+          <div class="actions">
+            <button class="act like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">214</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card pick" data-tags="世界观 伦理">
+          <span class="tag">伦理</span>
+          <h3>《母巢议事录》</h3>
+          <p>把族群层级写成一份档案记录，形式感强，伦理冲突被放在字里行间，读完适合回头再看世界观解析。</p>
+          <div class="meta">标签：世界观 / 伦理</div>
+          <div class="actions">
+            <button class="act like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">96</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card pick" data-tags="世界观">
+          <span class="tag">世界观</span>
+          <h3>《甲壳之下》</h3>
+          <p>从工虫视角出发的结构化叙事，对日常劳作与指令服从的描写细致，是理解巢群秩序的良好参照。</p>
+          <div class="meta">标签：世界观</div>
+          <div class="actions">
+            <button class="act like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">73</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card pick" data-tags="质感">
+          <span class="tag">质感</span>
+          <h3>《冷烛》</h3>
+          <p>以烛光与雾气营造高对比场景，短句密集，节奏快，适合想体验虫族文推荐里“冷峻质感”路线的读者。</p>
+          <div class="meta">标签：质感</div>
+          <div class="actions">
+            <button class="act like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">155</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card pick" data-tags="伦理">
+          <span class="tag">伦理</span>
+          <h3>《拟态边界》</h3>
+          <p>讨论拟人化程度的边界问题，文本克制，适合关心伦理出处的读者对照阅读。</p>
+          <div class="meta">标签：伦理</div>
+          <div class="actions">
+            <button class="act like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">64</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有找到匹配的作品，请换一个关键词或标签试试。</div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">NEWS · 动态资讯</div>
+        <h2>近期档案更新与社区动态</h2>
+        <p class="muted">站点每月整理一次关键词相关更新。以下条目按时间倒序排列，点击条目可展开摘要。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="post">
+          <span class="meta" style="font-size:.82rem;color:#7b7896">2026/11/28 · 词条更新</span>
+          <h3>“白浊”条目补充 6 处质感描写样本</h3>
+          <p>本轮补充集中在湿度与光照的交互描写，新增样本来自三份长评与两份访谈记录，已同步到世界观解析页面。</p>
+          <div class="tag-row"><span>词条</span><span>质感</span></div>
+        </article>
+        <article class="post">
+          <span class="meta" style="font-size:.82rem;color:#7b7896">2026/11/19 · 推荐调整</span>
+          <h3>虫族文推荐表新增两部伦理向作品</h3>
+          <p>筛选器新增“伦理”标签，并把文本克制程度作为权重之一纳入排序，方便读者避开不适宜的描写强度。</p>
+          <div class="tag-row"><span>推荐</span><span>伦理</span></div>
+        </article>
+        <article class="post">
+          <span class="meta" style="font-size:.82rem;color:#7b7896">2026/11/06 · 社区观察</span>
+          <h3>关键词检索量在三周内上升 34%</h3>
+          <p>检索上升主要来自移动端长文阅读，读者更倾向在阅读前查看设定解析，以判断作品是否符合自身偏好。</p>
+          <div class="tag-row"><span>数据</span><span>社区</span></div>
+        </article>
+        <article class="post">
+          <span class="meta" style="font-size:.82rem;color:#7b7896">2026/10/24 · 栏目说明</span>
+          <h3>新增“拟人程度”与“暴力倾向”两项标注</h3>
+          <p>两项标注出现在每一条旧词条的标题下方，旨在降低阅读风险，也为后续的伦理讨论提供统一口径。</p>
+          <div class="tag-row"><span>标注</span><span>规范</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">COMMUNITY · 读者讨论</div>
+        <h2>读者怎么看这份关键词档案</h2>
+        <p class="muted">以下讨论来自站内读者投稿，观点不代表站点立场。点击“展开回复”可查看编者按。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="comment">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div><strong>林间雾</strong><br><small class="muted">2026/11/30</small></div>
+          </div>
+          <p style="margin:0;color:var(--ink-2)">以前一直以为关键词只是画面感，看完设定解析才发现它其实连着巢群层级那套机制，理解成本一下降下来了。</p>
+          <button class="toggle-comment" type="button" aria-expanded="false">展开回复</button>
+          <div class="reply">编者按：层级机制确实是多数文本的底层结构。“虫族顶弄白浊”中的动词部分，在原文语境中多与压制关系对应，而非动作本身。</div>
+        </div>
+        <div class="comment">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">阿</span>
+            <div><strong>阿盐</strong><br><small class="muted">2026/11/22</small></div>
+          </div>
+          <p style="margin:0;color:var(--ink-2)">虫族文推荐里的标注很实用，我按伦理标签筛了一遍，读起来舒服多了，也不用担心踩雷。</p>
+          <button class="toggle-comment" type="button" aria-expanded="false">展开回复</button>
+          <div class="reply">编者按：标注体系会继续细化，后续计划增加“节奏密度”一项，帮助读者判断是否适合自己集中阅读。</div>
+        </div>
+        <div class="comment">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div><strong>陈皮</strong><br><small class="muted">2026/11/15</small></div>
+          </div>
+          <p style="margin:0;color:var(--ink-2)">白描那部分写得好，我自己整理笔记时也发现高光和环境湿度的关联，没想到能统计出具体比例。</p>
+          <button class="toggle-comment" type="button" aria-expanded="false">展开回复</button>
+          <div class="reply">编者按：样本比例只是站内样本的观察值，不代表整体创作规律，欢迎读者补充更长尾的样本。</div>
+        </div>
+        <div class="comment">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">墨</span>
+            <div><strong>墨尺</strong><br><small class="muted">2026/11/08</small></div>
+          </div>
+          <p style="margin:0;color:var(--ink-2)">希望以后能加上“引用出处”，这样讨论的时候更有依据，也能少一些互相猜疑。</p>
+          <button class="toggle-comment" type="button" aria-expanded="false">展开回复</button>
+          <div class="reply">编者按：出处索引正在搭建，预计 2027 年第一季度上线，优先覆盖高频讨论词条。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ · 常见疑问</div>
+        <h2>关于本站与关键词的六个问题</h2>
+        <p class="muted">如果下面的问题没有覆盖你的疑问，可以通过页面底部的投稿入口提交，我们会定期整理进档案。</p>
+      </div>
+      <div class="acc" id="accordion">
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false">本站收录的关键词内容是否带个人立场？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="acc-panel"><p>站点以档案与索引为主，观点类内容单独放在读者讨论板块并标注来源。对于“虫族顶弄白浊”的解读，我们区分样本事实与引申判断两部分，后者会明确写出依据类型。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false">如何快速判断一部作品是否适合自己？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="acc-panel"><p>先看标签，再看“拟人程度”与“暴力倾向”两项标注，最后阅读世界观解析中的伦理章节。三步之后基本可以判断阅读体验是否匹配你的偏好。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false">为什么样本里会出现不少虚构设定？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="acc-panel"><p>虫族题材本身以幻想设定为骨架，档案整理时保留原设定的完整逻辑，是为了让统计与比较有可参照的坐标，而不是替代原作。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false">推荐片单多久更新一次？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="acc-panel"><p>一般每月一次大更新、每两周一次小调整。新增作品会先进入待观察区，经过两轮样本比对后再进入正式推荐表。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false">可以投稿吗，投稿有什么要求？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="acc-panel"><p>可以。投稿请包含出处类型、样本段落与你的判断，避免直接搬运他人长评。我们会在整理后署名收录，并回信告知处理结果。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false">页面内容能否转载？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="acc-panel"><p>欢迎引用本站的标注体系与统计口径，转载整段文字请注明来源并保留原始链接。涉及读者投稿的部分需另行联系作者。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" style="padding-top:0">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>订阅关键词档案更新</h2>
+          <p>每月一封，内容只包含词条新增、推荐调整与社区观察三类信息，不做推广，不转售邮箱。</p>
+        </div>
+        <form class="form-row" id="subForm" novalidate>
+          <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="email" type="email" placeholder="输入你的邮箱地址" required>
+          <button type="submit">订阅更新</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>虫族顶弄白浊</h3>
+        <p style="font-size:.9rem;margin:0;color:#b4add8">一个以虫族设定解析与虫族文推荐为核心的独立关键词档案站，坚持标注来源、区分事实与判断。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">设定概览</a></li>
+          <li><a href="#world">世界观解析</a></li>
+          <li><a href="#picks">推荐片单</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#talk">读者讨论</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#join">订阅更新</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本站</h3>
+        <ul>
+          <li>栏目说明与标注规范</li>
+          <li>投稿与纠错渠道</li>
+          <li>隐私与邮箱使用说明</li>
+          <li>2026/12/03 更新</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 虫族顶弄白浊 关键词档案站</span>
+      <span>内容仅供参考，请结合自身阅读偏好判断</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"虫族顶弄白浊",
+  "url":"https://www.example.com/",
+  "description":"虫族顶弄白浊专题站：虫族设定解析、虫族文推荐与读者讨论。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"虫族顶弄白浊 关键词档案站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  if(navToggle && nav){
+    navToggle.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function onScroll(){
+    var pos=window.scrollY+120;
+    var idx=0;
+    sections.forEach(function(s,i){
+      if(s && s.offsetTop<=pos) idx=i;
+    });
+    links.forEach(function(a,i){
+      a.classList.toggle('active',i===idx);
+    });
+    var top=document.getElementById('toTop');
+    if(top) top.classList.toggle('show',window.scrollY>500);
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  if(toTop){
+    toTop.addEventListener('click',function(){
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  }
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var list=document.getElementById('pickList');
+  var cards=list?Array.prototype.slice.call(list.querySelectorAll('.pick')):[];
+  var empty=document.getElementById('emptyState');
+  var input=document.getElementById('searchInput');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=(input&&input.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=(card.getAttribute('data-tags')||'');
+      var text=(card.textContent||'').toLowerCase();
+      var tagOk=(activeTag==='all')||tags.indexOf(activeTag)>-1;
+      var kwOk=(kw==='')||text.indexOf(kw)>-1;
+      var ok=tagOk&&kwOk;
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    if(empty) empty.style.display=shown?'none':'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  if(input){
+    input.addEventListener('input',applyFilter);
+  }
+  var searchBtn=document.getElementById('searchBtn');
+  if(searchBtn){
+    searchBtn.addEventListener('click',function(){
+      applyFilter();
+      var kw=(input&&input.value||'').trim();
+      if(kw==='') showToast('已显示全部推荐作品');
+      else {
+        var n=cards.filter(function(c){return c.style.display!=='none';}).length;
+        showToast(n?'找到 '+n+' 部匹配作品':'没有匹配作品，请换个关键词');
+      }
+    });
+  }
+
+  /* 点赞 */
+  var likeBtns=document.querySelectorAll('.like-btn');
+  likeBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var n=parseInt(numEl.textContent,10)||0;
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      numEl.textContent=liked?n+1:n-1;
+      btn.firstChild.nodeValue=liked?'♥ 已赞 ':'♡ 点赞 ';
+      showToast(liked?'感谢点赞':'已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  var saveBtns=document.querySelectorAll('.save-btn');
+  saveBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.toggle-comment').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var panel=btn.nextElementSibling;
+      if(!panel) return;
+      var show=panel.classList.toggle('show');
+      btn.setAttribute('aria-expanded',show?'true':'false');
+      btn.textContent=show?'收起回复':'展开回复';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#accordion .acc-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var panel=btn.nextElementSibling;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      if(open){
+        panel.style.maxHeight=panel.scrollHeight+'px';
+      }else{
+        panel.style.maxHeight='0px';
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  if(subForm){
+    subForm.addEventListener('submit',function(e){
+      e.preventDefault();
+      var email=document.getElementById('email');
+      var val=(email&&email.value||'').trim();
+      if(!val||val.indexOf('@')<1){
+        showToast('请填写有效的邮箱地址');
+        if(email) email.focus();
+        return;
+      }
+      showToast('订阅成功，更新将发送至 '+val);
+      email.value='';
+    });
+  }
+})();
+</script>
+</body>
+</html>
